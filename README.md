@@ -80,7 +80,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ![alt text](image.png)
 =======
-<img width="1920" height="1080" alt="smiley" src="https://github.com/user-attachments/assets/88948d29-98ea-426d-b0b7-c96ece2b040f" />
+<img width="1160" height="1032" alt="image" src="https://github.com/user-attachments/assets/a4c7f32e-08cc-459a-ae0e-e6019d6267c1" />
+
 
 >>>>>>> 850b7381012e201b5246bd3c15020b24c466d8e7
 
